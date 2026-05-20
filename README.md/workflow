@@ -1,0 +1,92 @@
+ AI-Powered Business Automation Assistant
+
+# Project Overview
+This project is an AI-powered business automation system that handles user queries, lead management, and automation workflows using AI (Gemini API). It also stores user data and provides an admin dashboard.
+
+
+
+# Features
+
+-  AI Chatbot (Gemini API based)
+-  Lead Capture Form
+-  Data Storage using SQLite
+-  Admin Dashboard for viewing leads
+-  Automation Workflow (Form → Database)
+-  Web-based Interface using Flask
+
+
+# Tech Stack
+
+- Python
+- Flask
+- HTML, CSS, JavaScript
+- SQLite
+- Google Gemini API
+
+---
+
+## 📁 Project Structure
+│
+├── app.py
+├── database.db
+├── requirements.txt
+│
+├── templates/
+│ ├── index.html
+│ └── dashboard.html
+│
+├── static/
+│ └── style.css
+│
+└── README.md
+Installation & Setup
+
+# 1. Clone Repository
+
+git clone https://github.com/your-username/ai-business-assistant.git
+cd ai-business-assistant
+
+
+# 2. Create Virtual Environment
+
+python -m venv venv
+venv\Scripts\activate
+
+
+# 3. Install Dependencies
+
+pip install flask google-generativeai
+
+
+# 4. Run Project
+
+python app.py
+
+
+---
+
+# Live URLs
+
+- Home Page: http://127.0.0.1:5000
+- Dashboard: http://127.0.0.1:5000/dashboard
+
+---
+
+## 📊 Workflow
+
+User → Web Form → Flask Backend → SQLite Database → Dashboard  
+User → Chatbot → Gemini API → AI Response
+
+---
+
+# Demo Video
+
+(Upload your 5–7 min demo video and paste link here)
+
+---
+
+# Author
+
+- Name: Jyoti Surwase
+- Course: BE Computer 
+- College: Keystone School of Engineering
